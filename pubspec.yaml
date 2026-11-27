@@ -1,0 +1,64 @@
+name: news_app
+description: "NewsFlutt(English) — English news from Bangladesh and the world."
+publish_to: 'none'
+
+# <versionName>+<versionCode>. Bump the +N on every Play upload.
+version: 1.0.1+2
+
+environment:
+  sdk: '>=3.2.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.6
+  shimmer: ^3.0.0
+  flutter_tts: ^4.2.0
+  flutter_html: ^3.0.0
+  xml: ^6.6.1
+  shared_preferences: ^2.5.4
+  http: ^1.6.0
+  html: 0.15.6 # 0.15.7 removed matches() used by flutter_html 3.0.0
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  url_launcher: ^6.3.2
+  cached_network_image: ^4.0.7
+  share_plus: ^13.3.1
+  flutter_local_notifications: ^23.0.4
+  workmanager: ^0.10.10
+  permission_handler: ^13.0.2
+  package_info_plus: ^10.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brand/
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: Assets/Fonts/Poppins-Light.ttf
+          weight: 300
+        - asset: Assets/Fonts/Poppins-Regular.ttf
+          weight: 400
+        - asset: Assets/Fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: Assets/Fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: Assets/Fonts/Poppins-Bold.ttf
+          weight: 700
+
+# `dart run flutter_launcher_icons` regenerates launcher icons from these.
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: false
+  image_path: "assets/icon/icon.png"
+  min_sdk_android: 24
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: "assets/icon/foreground.png"
+  adaptive_icon_monochrome: "assets/icon/monochrome.png"
